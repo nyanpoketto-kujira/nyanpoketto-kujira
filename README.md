@@ -1,6 +1,9 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="nyanpoketto — builder of small tools that actually get used" width="100%"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"/>
+  <img src="assets/banner.svg" alt="nyanpoketto — builder of small tools that actually get used" width="100%"/>
+</picture>
 
 [![nyanpo.my.id](https://img.shields.io/badge/nyanpo.my.id-ffb59d?style=for-the-badge&logo=googlechrome&logoColor=16130e)](https://nyanpo.my.id)
 [![Kaleido](https://img.shields.io/badge/kaleido.nyanpo.my.id-fda4af?style=for-the-badge&logo=gamepad&logoColor=16130e)](https://kaleido.nyanpo.my.id)
@@ -18,7 +21,10 @@ Pelajar TKJ yang kebanyakan ngoprek di luar jam sekolah. Fokusku **server game**
 - Server rumahan sendiri: VPS, Docker, Firecracker sandbox
 - Tanya aku soal: private server, launcher, UI pastel
 
-<img src="assets/divider.svg" alt="" width="100%"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"/>
+  <img src="assets/divider.svg" alt="" width="100%"/>
+</picture>
 
 ## Currently working on
 
@@ -39,30 +45,33 @@ Pelajar TKJ yang kebanyakan ngoprek di luar jam sekolah. Fokusku **server game**
 ![Python](https://img.shields.io/badge/Python-fda4af?style=for-the-badge&logo=python&logoColor=16130e)
 ![Dart / Flutter](https://img.shields.io/badge/Dart%20%2F%20Flutter-fde68a?style=for-the-badge&logo=flutter&logoColor=16130e)
 ![TypeScript](https://img.shields.io/badge/TypeScript-ffd9c4?style=for-the-badge&logo=typescript&logoColor=16130e)
-![JavaScript](https://img.shields.io/badge/JavaScript-fff6ec?style=for-the-badge&logo=javascript&logoColor=16130e)
-![Java](https://img.shields.io/badge/Java-fff6ec?style=for-the-badge&logo=openjdk&logoColor=16130e)
-![C++](https://img.shields.io/badge/C%2B%2B-fff6ec?style=for-the-badge&logo=cplusplus&logoColor=16130e)
-![Svelte](https://img.shields.io/badge/Svelte-fff6ec?style=for-the-badge&logo=svelte&logoColor=16130e)
-![Lua](https://img.shields.io/badge/Lua-fff6ec?style=for-the-badge&logo=lua&logoColor=16130e)
-![Shell](https://img.shields.io/badge/Shell-fff6ec?style=for-the-badge&logo=gnubash&logoColor=16130e)
+![JavaScript](https://img.shields.io/badge/JavaScript-fde68a?style=for-the-badge&logo=javascript&logoColor=16130e)
+![Java](https://img.shields.io/badge/Java-ffd9c4?style=for-the-badge&logo=openjdk&logoColor=16130e)
+![C++](https://img.shields.io/badge/C%2B%2B-fda4af?style=for-the-badge&logo=cplusplus&logoColor=16130e)
+![Svelte](https://img.shields.io/badge/Svelte-ffb59d?style=for-the-badge&logo=svelte&logoColor=16130e)
+![Lua](https://img.shields.io/badge/Lua-ffd9c4?style=for-the-badge&logo=lua&logoColor=16130e)
+![Shell](https://img.shields.io/badge/Shell-fde68a?style=for-the-badge&logo=gnubash&logoColor=16130e)
 ![Linux / VPS](https://img.shields.io/badge/Linux%20%2F%20VPS-ffc9a3?style=for-the-badge&logo=linux&logoColor=16130e)
 ![Docker](https://img.shields.io/badge/Docker-c4b5fd?style=for-the-badge&logo=docker&logoColor=16130e)
-![Git](https://img.shields.io/badge/Git-fff6ec?style=for-the-badge&logo=git&logoColor=16130e)
+![Git](https://img.shields.io/badge/Git-ffb59d?style=for-the-badge&logo=git&logoColor=16130e)
 
-<img src="assets/divider.svg" alt="" width="100%"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"/>
+  <img src="assets/divider.svg" alt="" width="100%"/>
+</picture>
 
 ## Pinned projects
 
 <div align="center">
 
-<a href="https://github.com/nyanpoketto-kujira/kaleido-open-private-server"><img src="https://github-readme-stats.vercel.app/api/pin/?username=nyanpoketto-kujira&repo=kaleido-open-private-server&bg_color=fff6ec&title_color=c73e54&text_color=16130e&icon_color=f0654a&border_color=16130e" alt="kaleido-open-private-server"/></a>
-<a href="https://github.com/nyanpoketto-kujira/kaleido-open-launcher"><img src="https://github-readme-stats.vercel.app/api/pin/?username=nyanpoketto-kujira&repo=kaleido-open-launcher&bg_color=fff6ec&title_color=c73e54&text_color=16130e&icon_color=f0654a&border_color=16130e" alt="kaleido-open-launcher"/></a>
+<a href="https://github.com/nyanpoketto-kujira/kaleido-open-private-server"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=nyanpoketto-kujira&repo=kaleido-open-private-server&bg_color=161b22&title_color=ff7b93&text_color=e6edf3&icon_color=ff8a75&border_color=30363d"/><img src="https://github-readme-stats.vercel.app/api/pin/?username=nyanpoketto-kujira&repo=kaleido-open-private-server&bg_color=fff6ec&title_color=c73e54&text_color=16130e&icon_color=f0654a&border_color=16130e" alt="kaleido-open-private-server"/></picture></a>
+<a href="https://github.com/nyanpoketto-kujira/kaleido-open-launcher"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=nyanpoketto-kujira&repo=kaleido-open-launcher&bg_color=161b22&title_color=ff7b93&text_color=e6edf3&icon_color=ff8a75&border_color=30363d"/><img src="https://github-readme-stats.vercel.app/api/pin/?username=nyanpoketto-kujira&repo=kaleido-open-launcher&bg_color=fff6ec&title_color=c73e54&text_color=16130e&icon_color=f0654a&border_color=16130e" alt="kaleido-open-launcher"/></picture></a>
 
-<a href="https://github.com/nyanpoketto-kujira/mini-tmux"><img src="https://github-readme-stats.vercel.app/api/pin/?username=nyanpoketto-kujira&repo=mini-tmux&bg_color=fff6ec&title_color=c73e54&text_color=16130e&icon_color=f0654a&border_color=16130e" alt="mini-tmux"/></a>
-<a href="https://github.com/nyanpoketto-kujira/masjid-you"><img src="https://github-readme-stats.vercel.app/api/pin/?username=nyanpoketto-kujira&repo=masjid-you&bg_color=fff6ec&title_color=c73e54&text_color=16130e&icon_color=f0654a&border_color=16130e" alt="masjid-you"/></a>
+<a href="https://github.com/nyanpoketto-kujira/mini-tmux"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=nyanpoketto-kujira&repo=mini-tmux&bg_color=161b22&title_color=ff7b93&text_color=e6edf3&icon_color=ff8a75&border_color=30363d"/><img src="https://github-readme-stats.vercel.app/api/pin/?username=nyanpoketto-kujira&repo=mini-tmux&bg_color=fff6ec&title_color=c73e54&text_color=16130e&icon_color=f0654a&border_color=16130e" alt="mini-tmux"/></picture></a>
+<a href="https://github.com/nyanpoketto-kujira/masjid-you"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=nyanpoketto-kujira&repo=masjid-you&bg_color=161b22&title_color=ff7b93&text_color=e6edf3&icon_color=ff8a75&border_color=30363d"/><img src="https://github-readme-stats.vercel.app/api/pin/?username=nyanpoketto-kujira&repo=masjid-you&bg_color=fff6ec&title_color=c73e54&text_color=16130e&icon_color=f0654a&border_color=16130e" alt="masjid-you"/></picture></a>
 
-<a href="https://github.com/nyanpoketto-kujira/otakunime-discord"><img src="https://github-readme-stats.vercel.app/api/pin/?username=nyanpoketto-kujira&repo=otakunime-discord&bg_color=fff6ec&title_color=c73e54&text_color=16130e&icon_color=f0654a&border_color=16130e" alt="otakunime-discord"/></a>
-<a href="https://github.com/nyanpoketto-kujira/nekios-core"><img src="https://github-readme-stats.vercel.app/api/pin/?username=nyanpoketto-kujira&repo=nekios-core&bg_color=fff6ec&title_color=c73e54&text_color=16130e&icon_color=f0654a&border_color=16130e" alt="nekios-core"/></a>
+<a href="https://github.com/nyanpoketto-kujira/otakunime-discord"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=nyanpoketto-kujira&repo=otakunime-discord&bg_color=161b22&title_color=ff7b93&text_color=e6edf3&icon_color=ff8a75&border_color=30363d"/><img src="https://github-readme-stats.vercel.app/api/pin/?username=nyanpoketto-kujira&repo=otakunime-discord&bg_color=fff6ec&title_color=c73e54&text_color=16130e&icon_color=f0654a&border_color=16130e" alt="otakunime-discord"/></picture></a>
+<a href="https://github.com/nyanpoketto-kujira/nekios-core"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=nyanpoketto-kujira&repo=nekios-core&bg_color=161b22&title_color=ff7b93&text_color=e6edf3&icon_color=ff8a75&border_color=30363d"/><img src="https://github-readme-stats.vercel.app/api/pin/?username=nyanpoketto-kujira&repo=nekios-core&bg_color=fff6ec&title_color=c73e54&text_color=16130e&icon_color=f0654a&border_color=16130e" alt="nekios-core"/></picture></a>
 
 </div>
 
@@ -73,16 +82,19 @@ Pelajar TKJ yang kebanyakan ngoprek di luar jam sekolah. Fokusku **server game**
 - **[otakunime-discord](https://github.com/nyanpoketto-kujira/otakunime-discord)** — Discord Activity watch party (nobar) dengan scraper Otakudesu. `TypeScript`
 - **[nekios-core](https://github.com/nyanpoketto-kujira/nekios-core)** — Eksperimen OS/launcher sendiri: core, remote, dan edisi sekolah. `Dart`
 
-<img src="assets/divider.svg" alt="" width="100%"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"/>
+  <img src="assets/divider.svg" alt="" width="100%"/>
+</picture>
 
 ## GitHub stats
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=nyanpoketto-kujira&show_icons=true&bg_color=fff6ec&title_color=c73e54&text_color=16130e&icon_color=f0654a&border_color=16130e" alt="nyanpo's GitHub stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nyanpoketto-kujira&layout=compact&bg_color=fff6ec&title_color=c73e54&text_color=16130e&border_color=16130e" alt="Most used languages"/>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=nyanpoketto-kujira&show_icons=true&bg_color=161b22&title_color=ff7b93&text_color=e6edf3&icon_color=ff8a75&border_color=30363d"/><img src="https://github-readme-stats.vercel.app/api?username=nyanpoketto-kujira&show_icons=true&bg_color=fff6ec&title_color=c73e54&text_color=16130e&icon_color=f0654a&border_color=16130e" alt="nyanpo's GitHub stats"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=nyanpoketto-kujira&layout=compact&bg_color=161b22&title_color=ff7b93&text_color=e6edf3&border_color=30363d"/><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nyanpoketto-kujira&layout=compact&bg_color=fff6ec&title_color=c73e54&text_color=16130e&border_color=16130e" alt="Most used languages"/></picture>
 
-<img src="https://streak-stats.demolab.com/?user=nyanpoketto-kujira&background=fff6ec&border=16130e&stroke=fda4af&ring=f0654a&fire=f0654a&currStreakNum=16130e&sideNums=16130e&currStreakLabel=c73e54&sideLabels=16130e&dates=8a7a6a" alt="Contribution streak"/>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=nyanpoketto-kujira&background=161b22&border=30363d&stroke=30363d&ring=ff8a75&fire=ff8a75&currStreakNum=f0f6fc&sideNums=f0f6fc&currStreakLabel=ff7b93&sideLabels=e6edf3&dates=8b949e"/><img src="https://streak-stats.demolab.com/?user=nyanpoketto-kujira&background=fff6ec&border=16130e&stroke=fda4af&ring=f0654a&fire=f0654a&currStreakNum=16130e&sideNums=16130e&currStreakLabel=c73e54&sideLabels=16130e&dates=8a7a6a" alt="Contribution streak"/></picture>
 
 </div>
 
@@ -102,6 +114,9 @@ Pelajar TKJ yang kebanyakan ngoprek di luar jam sekolah. Fokusku **server game**
 
 Paling cepat nyambung lewat Discord komunitas Kaleido, atau intip wiki-nya dulu.
 
-<img src="assets/divider.svg" alt="" width="100%"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"/>
+  <img src="assets/divider.svg" alt="" width="100%"/>
+</picture>
 
 <div align="center"><sub>nyankyuto ikut jagain profil ini 🐾</sub></div>
