@@ -123,7 +123,8 @@ Pelajar TKJ yang kebanyakan ngoprek di luar jam sekolah. Fokusku **server game**
 [![Website](https://img.shields.io/badge/Website-ffb59d?style=for-the-badge&logo=googlechrome&logoColor=16130e)](https://nyanpo.my.id)
 [![Discord](https://img.shields.io/badge/Discord-fda4af?style=for-the-badge&logo=discord&logoColor=16130e)](https://discord.gg/wHn74QRYVC)
 [![Wiki](https://img.shields.io/badge/Wiki-fde68a?style=for-the-badge&logo=wikimediafoundation&logoColor=16130e)](https://wiki.nyanpo.my.id)
-![pengunjung](https://komarev.com/ghpvc/?username=nyanpoketto-kujira&label=pengunjung&color=fda4af&style=flat-square)
+
+<div align="center"><img src="assets/nyankyuto-visitor.svg" alt="nyankyuto memegang papan angka pengunjung" height="240"/><img src="https://komarev.com/ghpvc/?username=nyanpoketto-kujira&label=pengunjung&color=fda4af&style=flat-square" alt="jumlah pengunjung profil" height="40"/></div>
 
 Paling cepat nyambung lewat Discord komunitas Kaleido, atau intip wiki-nya dulu.
 
