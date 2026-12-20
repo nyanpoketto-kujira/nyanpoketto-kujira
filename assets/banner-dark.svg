@@ -13,4 +13,16 @@
 <text x="304" y="216" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="27" font-weight="600" fill="#f0f6fc" opacity="0.62">@nyanpoketto-kujira · builder of small tools that actually get used</text>
 <text x="304" y="262" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="25" fill="#f0f6fc">Halo! Aku nyanpo — bikin <tspan font-weight="700" fill="#ff7b93">Kaleido</tspan>, private server + launcher OverField</text>
 <text x="304" y="298" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="25" fill="#f0f6fc">yang jalan beneran, plus alat-alat kecil lain yang kepakai tiap hari.</text>
+
+<g aria-hidden="true">
+  <defs>
+    <path id="spark" d="M0,-14 C2,-4 4,-2 14,0 C4,2 2,4 0,14 C-2,4 -4,2 -14,0 C-4,-2 -2,-4 0,-14 Z"/>
+  </defs>
+  <g transform="translate(1015,72)"><use href="#spark" fill="#f0654a"><animate attributeName="opacity" values="0.25;1;0.25" dur="2.6s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="scale" values="0.7;1.15;0.7" dur="2.6s" repeatCount="indefinite"/></use></g>
+  <g transform="translate(1085,118)"><use href="#spark" fill="#fda4af"><animate attributeName="opacity" values="1;0.3;1" dur="3.4s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="scale" values="1;0.65;1" dur="3.4s" repeatCount="indefinite"/></use></g>
+  <g transform="translate(1140,58)"><use href="#spark" fill="#fde68a"><animate attributeName="opacity" values="0.4;1;0.4" dur="2.1s" begin="0.7s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="scale" values="0.6;1;0.6" dur="2.1s" begin="0.7s" repeatCount="indefinite"/></use></g>
+  <g transform="translate(955,132)"><use href="#spark" fill="#ffc9a3"><animate attributeName="opacity" values="0.3;0.9;0.3" dur="3s" begin="1.2s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="scale" values="0.55;0.9;0.55" dur="3s" begin="1.2s" repeatCount="indefinite"/></use></g>
+  <clipPath id="stripclip"><path d="M4 22 a18 18 0 0 1 18-18 h1156 a18 18 0 0 1 18 18 v0 h-1192 z"/></clipPath>
+  <g clip-path="url(#stripclip)"><rect x="-220" y="0" width="220" height="18" fill="#ffffff" opacity="0.35"><animate attributeName="x" values="-220;1200" dur="5s" repeatCount="indefinite"/></rect></g>
+</g>
 </svg>

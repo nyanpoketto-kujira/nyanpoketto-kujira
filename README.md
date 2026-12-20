@@ -98,6 +98,19 @@ Pelajar TKJ yang kebanyakan ngoprek di luar jam sekolah. Fokusku **server game**
 
 </div>
 
+## Contribution cat
+
+<sub>nyankyuto jalan menyusuri grafik kontribusi sambil makan kotaknya, digenerate otomatis tiap 12 jam</sub>
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/contrib-cat-dark.svg"/>
+  <img src="assets/contrib-cat.svg" alt="nyankyuto walks nyanpo's contribution graph eating the cells" width="100%"/>
+</picture>
+
+</div>
+
 ## Highlights
 
 - Client Android CN OverField hasil patch bisa masuk server sendiri dari HP asli, tanpa VPN
