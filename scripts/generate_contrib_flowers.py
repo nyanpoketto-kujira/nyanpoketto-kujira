@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Generate animated contribution garden: contribution cells bloom as big flowers,
-empty days are swaying grass tufts so the garden never looks barren.
+empty days are pale swaying sprouts so the garden never looks barren.
 Data: public GitHub contributions calendar for nyanpoketto-kujira (real levels only;
 grass/sparkles are decoration, never fake contribution flowers).
 Outputs assets/contrib-flowers.svg (light) and assets/contrib-flowers-dark.svg (dark)."""
@@ -70,19 +70,19 @@ def build(dark):
         bg, border, text = "#161b22", "#30363d", "#e6edf3"
         palette = ["#3a4a3a", "#e0566e", "#f0654a", "#ff8a75", "#ffb59d"]
         inner = ["", "#fda4af", "#ffb59d", "#ffc9a3", "#fde68a"]
-        greens = ["#2f5d3a", "#3a7350", "#478a5c"]
-        stem = "#478a5c"
-        grad = ("#1b2a22", "#161b22")      # soft mossy ground into card bg
-        soil = "#223128"
+        greens = ["#4a4a55", "#5a5560", "#6b5f6a"]  # tunas pucat keabu-plum, bukan rumput hijau
+        stem = "#7a8a72"  # hijau hanya sisa tipis di tangkai
+        grad = ("#241a26", "#161b22")      # gradasi plum/rose sangat lembut ke card bg
+        soil = "#2a2130"
         spark = "#fde68a"
     else:
         bg, border, text = "#fff6ec", "#16130e", "#16130e"
         palette = ["#b7d3a8", "#ff8a75", "#f0654a", "#e0566e", "#c73e54"]
         inner = ["", "#ffc9a3", "#ffb59d", "#fda4af", "#fda4af"]
-        greens = ["#7fb069", "#95c17d", "#a7c98b"]
-        stem = "#5d8a4e"
-        grad = ("#fdf0dc", "#eef3d8")      # warm cream into pale meadow
-        soil = "#f0e3c8"
+        greens = ["#d8c9b8", "#e3cfc0", "#cdbfae"]  # tunas krem-pink pucat, hijau nyaris hilang
+        stem = "#9aa87e"  # hijau hanya sisa tipis di tangkai
+        grad = ("#fff6ec", "#ffe9d6")      # cream ke peach pucat
+        soil = "#f7e3cc"
         spark = "#f59e0b"
     out = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="nyanpo\'s contribution garden blooming">']
     out.append('<defs>'
@@ -137,7 +137,7 @@ def build(dark):
                    f'{min((begin+1.4)/DUR,0.98):.3f};0.93;0.985;1" dur="{DUR}s" repeatCount="indefinite"/>'
                    f'<use href="#f{level}"/></g></g>')
     out.append(f'<text x="{PAD_X}" y="{H-10}" font-family="\'Segoe UI\',Helvetica,Arial,sans-serif" font-size="14" fill="{text}" opacity="0.8">'
-               f'taman kontribusi nyanpo, mekar satu-satu · bunga = kontribusi (makin besar makin banyak) · rumput = hari kosong</text>')
+               f'taman kontribusi nyanpo, mekar satu-satu · bunga = kontribusi (makin besar makin banyak) · tunas pucat = hari kosong</text>')
     out.append('</svg>')
     return "\n".join(out)
 
